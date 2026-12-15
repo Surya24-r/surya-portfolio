@@ -101,7 +101,7 @@ export const experience: Experience[] = [
   {
     role: "Full Stack Developer Intern",
     company: "Interasoul Private Limited",
-    period: "Feb 2026 – Aug 2026",
+    period: "June 2026 – November 2026",
     location: "India",
     summary:
       "Contributed to the end-to-end engineering of full-stack applications, combining modern frontend and backend technologies with AI-powered development workflows. Worked across product planning, UI implementation, API architecture, database integration, intelligent automation, testing, and application delivery.",
