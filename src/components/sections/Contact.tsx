@@ -7,7 +7,7 @@ import SectionHeading from "../ui/SectionHeading";
 import FadeIn from "../ui/FadeIn";
 import SocialLink from "../ui/SocialLink";
 import { profile, socials } from "@/data/portfolio";
-import { Github, Linkedin, Code2 } from "lucide-react";
+import { Github, Linkedin } from "lucide-react";
 
 type FormState = { name: string; email: string; message: string; company: string };
 type FieldErrors = Partial<Record<"name" | "email" | "message", string>>;
