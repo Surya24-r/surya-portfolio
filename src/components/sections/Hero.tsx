@@ -2,8 +2,7 @@
 
 import Image from "next/image";
 import { motion, useReducedMotion } from "framer-motion";
-import { Download, ArrowRight, Github, Linkedin, Code2, MapPin } from "lucide-react";
-import { profile, socials } from "@/data/portfolio";
+import { Download, ArrowRight, Github, Linkedin, MapPin } from "lucide-react";import { profile, socials } from "@/data/portfolio";
 import SocialLink from "../ui/SocialLink";
 
 const container = {

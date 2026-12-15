@@ -9,5 +9,5 @@ export function ThemeProvider({ children }: { children: ReactNode }) {
 }
 
 export function useTheme() {
-  return { theme: "green" as Theme, setTheme: (_theme: Theme) => {} };
+  return { theme: "green" as Theme, setTheme: () => {} };
 }

@@ -104,9 +104,7 @@ export default function Contact() {
             <SocialLink href={socials.linkedin} label="LinkedIn">
               <Linkedin size={18} />
             </SocialLink>
-            <SocialLink href={socials.leetcode} label="LeetCode">
-              <Code2 size={18} />
-            </SocialLink>
+           
           </div>
         </FadeIn>
 
@@ -183,7 +181,7 @@ export default function Contact() {
             <div role="status" aria-live="polite" className="min-h-[1.5rem] text-sm">
               {status.type === "success" && (
                 <p className="flex items-center gap-2 text-emerald-400">
-                  <CheckCircle2 size={16} /> Thanks! Your message has been sent. I'll get back to you soon.
+                  <CheckCircle2 size={16} /> Thanks! Your message has been sent. I&apos;ll get back to you soon.
                 </p>
               )}
               {status.type === "error" && (
