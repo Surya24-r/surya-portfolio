@@ -18,6 +18,6 @@ export const themes: Palette[] = [
 
 export const defaultTheme: ThemeId = "green";
 
-export function getPalette(_id?: ThemeId): Palette {
-  return themes[0];
+export function getPalette(id?: ThemeId): Palette {
+  return themes.find((t) => t.id === id) ?? themes[0];
 }
